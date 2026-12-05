@@ -1,3 +1,3 @@
 +++
-layout = "projectList"
+layout = "projectlist"
 +++
