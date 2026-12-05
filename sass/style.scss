@@ -13,3 +13,12 @@
 .navbar.is-primary .navbar-burger {
   color: var(--bulma-primary-invert);
 }
+
+.posts h3 a,
+.card .title a {
+  color: var(--bulma-primary);
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
