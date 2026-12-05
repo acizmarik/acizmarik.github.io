@@ -17,7 +17,7 @@
                 </figure>
             </div>
 
-            {{ range sort .Site.Params.Bio.Tags ".Weight" }}
+            {{ range sort .Site.Params.Bio.Tags "weight" }}
                 <span class="icon"> <i class="{{ .Css }}"></i></span>
                 {{ if .Link }}
                     <a href="{{ .Link }}">{{ .Text }}</a>
