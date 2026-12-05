@@ -1,7 +1,15 @@
 @charset "utf-8";
 
 // Override Bulma styles
-$primary: hsl(218, 53%, 53%);
-$footer-padding: 3rem 1.5rem 3rem;
+@use "bulma/sass/utilities" with (
+  $primary: hsl(218, 53%, 53%)
+);
+@use "bulma/sass/layout/footer" with (
+  $footer-padding: 3rem 1.5rem 3rem
+);
+@use "bulma/versions/bulma-no-dark-mode";
 
-@import "../node_modules/bulma/bulma.sass";
+// Bulma 1 colors the burger with the link color, which is invisible on a primary navbar
+.navbar.is-primary .navbar-burger {
+  color: var(--bulma-primary-invert);
+}
