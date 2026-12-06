@@ -13,7 +13,7 @@ I am Andrej Čižmárik. Currently, I work as a Software Engineer at Veeam Softw
 
 Prior to that, I worked as a Software Engineer at RIGANTI. I was one of the core developers for the DotVVM framework - I worked mainly on its binding compiler, runtime code generation, javascript transpiler, validation system, custom Roslyn Analyzers and DotVVM's Visual Studio Extension. Other than that, I also participated in a few client projects within the .NET ecosystem.
 
-I graduated from [Computer Science Master's programme](https://www.mff.cuni.cz/en) at Charles Univesity, specializing in distributed and reliable systems.
+I graduated from [Computer Science Master's programme](https://www.mff.cuni.cz/en) at Charles University, specializing in distributed and reliable systems.
 
 ## Interests
 
@@ -23,4 +23,4 @@ Right now, I am mainly interested in the system-oriented programming, distribute
 
 ## Projects
 
-If you are curious about projects I worked on, feel free to visit my [Projects](/projects) page. Alternatively, you can also view my [GitHub page](https://github.com/acizmarik), or my [GitLab page](https://gitlab.com/acizmarik) profiles.
+If you are curious about projects I worked on, feel free to visit my [Projects](/projects) page. You can also find me on [GitHub](https://github.com/acizmarik) and [GitLab](https://gitlab.com/acizmarik).

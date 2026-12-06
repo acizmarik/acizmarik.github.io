@@ -19,7 +19,7 @@ Let's assume that we emitted the following method body:
 {{< highlight csharp "linenos=table,hl_lines=1,linenostart=1" >}}
 IL_0000: pop // Remove top element from evaluation stack <-- invalid operation (empty stack)
 IL_0001: ret // Return control flow to the caller
-{{< / highlight >}}</br>
+{{< / highlight >}}
 
 Once JIT compiler tries to compile the method above, an `InvalidProgramException` gets thrown. Since the first instruction of the method is `pop`, we are attempting to remove an element from an empty evaluation stack. Therefore, if executed this would result in a stack underflow - which is by no means valid, nor memory safe. This exception generally reveals the signature of the violating method, but not the exact reason (stack underflow on offset *IL_0000*). Regardless, it at least narrows the problem down to a single method.
 
@@ -29,7 +29,7 @@ That was not that bad right? It seems like we can trust JIT with identifying inv
 IL_0000: newobj    instance void [System.Private.CoreLib]System.Object::.ctor() // Create new instance of type "Object" and push it onto stack
 IL_0005: call      void [System.Console]System.Console::WriteLine(string) // Method call <-- invalid operation (types mismatch)
 IL_000A: ret
-{{< / highlight >}}</br>
+{{< / highlight >}}
 
 JIT compiler would not have any issue with compiling the method above. However, we can clearly see that the code is not type safe. On the first line we create a new instance of `object` and then call the `System.Console::WriteLine(string)` overload. Therefore, we are passing a reference to an `object` instead of a reference to a `string` as expected by the called method. What's more interesting is that the code even executes and (probably) does not even throw any exceptions.
 
@@ -44,7 +44,7 @@ ILVerify can be installed as a dotnet global tool. Just to quickly showcase its 
 {{< highlight txt "linenos=table,linenostart=1" >}}
 [IL]: Error [StackUnderflow]: [<path-to-assembly.dll> : P::M1()][offset 0x00000000] Stack underflow.
 [IL]: Error [StackUnexpected]: [<path-to-assembly.dll> : P::M2()][offset 0x00000005][found ref 'object'] Unexpected type on the stack.
-{{< / highlight >}}</br>
+{{< / highlight >}}
 
 We can see from the output above that ILVerify was able to identify both problems without any issues. Therefore, if we have the modified assembly available, we can just give it to ILVerify and check whether it contains any unverifiable IL. ILVerify does not need to be as fast as JIT compiler -- it can spend more time verifying the code (at the end of the day it is its sole purpose). As a result, we can easily identify also violations of the type safety. Therefore, it is a good idea to to use ILVerify or PEVerify whenever generating or rewriting IL.
 

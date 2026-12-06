@@ -5,8 +5,8 @@
     {{ range $pages.ByPublishDate.Reverse }}
     <article>
         <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-        {{ partial "metadata.html" . }}
-        <p>{{ .Summary }}</p>
+        <p>{{ partial "metadata.html" . }}</p>
+        {{ .Summary }}
         <hr>
     </article>
     {{ end }}

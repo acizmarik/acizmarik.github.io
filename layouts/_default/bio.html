@@ -9,11 +9,11 @@
     <div class="column is-5">
         <section class="section">
             <h1 class="has-text-centered">{{ .Site.Params.Bio.Header.Title }}</h1>
-            </br>
+            <br>
 
             <div class="has-text-centered pb-5">
                 <figure class="image is-128x128 is-inline-block">
-                    <img class="is-rounded" src="{{ .Site.Params.Bio.Header.Photo }}">
+                    <img class="is-rounded" src="{{ .Site.Params.Bio.Header.Photo }}" alt="Photo of Andrej Čižmárik">
                 </figure>
             </div>
 
@@ -24,7 +24,7 @@
                 {{ else }}
                     {{ .Text }}
                 {{ end }}
-                </br>
+                <br>
             {{ end }}
 
             <h2>Contact</h2>

@@ -5,7 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
         el.addEventListener('click', () => {
           const target = el.dataset.target;
           const $target = document.getElementById(target);
-          el.classList.toggle('is-active');
+          const isActive = el.classList.toggle('is-active');
+          el.setAttribute('aria-expanded', isActive);
           $target.classList.toggle('is-active');
         });
       });
