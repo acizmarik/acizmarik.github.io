@@ -6,6 +6,7 @@ enableRobotsTXT = true
 
 [params]
   mainSections = ["posts"]
+  description = "Andrej Čižmárik writes about .NET, program analysis and concurrency."
 
   [params.bio]
     [params.bio.header]
