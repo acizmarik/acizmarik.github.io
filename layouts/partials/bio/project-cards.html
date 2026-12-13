@@ -1,67 +1,25 @@
+{{ range $p := site.Data.projects.projects }}
 <div class="card">
   <div class="card-content">
     <div class="media">
       <div class="media-left">
+        {{ with .logo }}
         <p class="image is-64x64">
-          <img src="/img/sharpdetect.svg" alt="SharpDetect logo">
+          <img src="{{ . }}" alt="{{ $p.name }} logo">
         </p>
-      </div>
-      <div class="media-right">
-        <p class="title is-4"><a href="https://github.com/acizmarik/sharpdetect">SharpDetect</a></p>
-        <p class="subtitle is-6">
-            Personal
-        </p>
-      </div>
-    </div>
-    <span class="tag is-primary">IL-rewriting</span>
-    <span class="tag is-primary">Code Analysis</span>
-    <span class="tag is-primary">.NET</span>
-    <span class="tag is-primary">C++</span>
-  </div>
-</div>
-<br>
-        
-<div class="card">
-  <div class="card-content">
-    <div class="media">
-      <div class="media-left">
-        <p class="image is-64x64">
-          <img src="/img/dotvvm.png" alt="DotVVM logo">
-        </p>
-      </div>
-      <div class="media-right">
-        <p class="title is-4"><a href="https://github.com/riganti/dotvvm">DotVVM</a></p>
-        <p class="subtitle is-6">
-            Contract @ RIGANTI s.r.o.
-        </p>
-      </div>
-    </div>
-    <span class="tag is-primary">MVVM</span>
-    <span class="tag is-primary">ASP.NET</span>
-    <span class="tag is-primary">.NET</span>
-    <span class="tag is-primary">Web</span>
-  </div>
-</div>
-<br>
-    
-<div class="card">
-  <div class="card-content">
-    <div class="media">
-      <div class="media-left">
+        {{ else }}
         <p class="icon image is-64x64">
-            <i class="fa fa-microchip fa-4x"></i>
+          <i class="{{ .icon }} fa-4x"></i>
         </p>
+        {{ end }}
       </div>
       <div class="media-right">
-        <p class="title is-4"><a href="https://gitlab.com/roboroborally">Robo-RoboRally</a></p>
-        <p class="subtitle is-6">
-            Student @ MFF.CUNI.CZ
-        </p>
+        <p class="title is-4"><a href="{{ .url }}">{{ .name }}</a></p>
+        <p class="subtitle is-6">{{ .role }}</p>
       </div>
     </div>
-    <span class="tag is-primary">AVR MCU</span>
-    <span class="tag is-primary">Electronics</span>
-    <span class="tag is-primary">C</span>
-    <span class="tag is-primary">.NET</span>
+    {{ range .tags }}<span class="tag is-primary">{{ . }}</span> {{ end }}
   </div>
 </div>
+<br>
+{{ end }}

@@ -1,0 +1,20 @@
+[[projects]]
+name = "SharpDetect"
+url = "https://github.com/acizmarik/sharpdetect"
+role = "Personal"
+logo = "/img/sharpdetect.svg"
+tags = ["IL-rewriting", "Code Analysis", ".NET", "C++"]
+
+[[projects]]
+name = "DotVVM"
+url = "https://github.com/riganti/dotvvm"
+role = "Contract @ RIGANTI s.r.o."
+logo = "/img/dotvvm.png"
+tags = ["MVVM", "ASP.NET", ".NET", "Web"]
+
+[[projects]]
+name = "Robo-RoboRally"
+url = "https://gitlab.com/roboroborally"
+role = "Student @ MFF.CUNI.CZ"
+icon = "fa fa-microchip"
+tags = ["AVR MCU", "Electronics", "C", ".NET"]
