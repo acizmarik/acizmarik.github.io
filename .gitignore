@@ -16,4 +16,4 @@ hugo.linux
 /node_modules
 
 # Sass
-/static/styles/style.css
+/assets/styles/style.css

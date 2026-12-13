@@ -4,8 +4,8 @@
   "description": "Personalized Bulma CSS",
   "main": "sass/style.scss",
   "scripts": {
-    "css-minify": "sass --no-source-map --load-path=node_modules --quiet-deps sass/style.scss static/styles/style.css --style=compressed",
-    "css-build": "sass --no-source-map --load-path=node_modules --quiet-deps sass/style.scss static/styles/style.css",
+    "css-minify": "sass --no-source-map --load-path=node_modules --quiet-deps sass/style.scss assets/styles/style.css --style=compressed",
+    "css-build": "sass --no-source-map --load-path=node_modules --quiet-deps sass/style.scss assets/styles/style.css",
     "css-watch": "npm run css-build -- --watch",
     "start": "npm run css-watch"
   },

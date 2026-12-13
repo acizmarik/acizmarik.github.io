@@ -25,6 +25,10 @@
     <meta property="article:published_time" content="{{ .PublishDate.Format "2006-01-02T15:04:05Z07:00" }}">
     {{ end }}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/styles/style.css?ver=3" type='text/css'>
+    {{- with resources.Get "styles/style.css" | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+    {{- else }}
+    {{- errorf "assets/styles/style.css is missing: run npm run css-build first" }}
+    {{- end }}
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" type='text/css'>
 </head>
