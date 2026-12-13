@@ -2,13 +2,15 @@
 name = "SharpDetect"
 url = "https://github.com/acizmarik/sharpdetect"
 role = "Personal"
+description = "Dynamic analysis tool that finds concurrency issues in .NET applications. A native CoreCLR profiler records what the target program does, and analysis plugins check it for concurrency bugs."
 logo = "/img/sharpdetect.svg"
-tags = ["IL-rewriting", "Code Analysis", ".NET", "C++"]
+tags = ["Dynamic Analysis", "Concurrency", "CoreCLR Profiler", ".NET", "C++"]
 
 [[projects]]
 name = "DotVVM"
 url = "https://github.com/riganti/dotvvm"
 role = "Contract @ RIGANTI s.r.o."
+description = "Open-source MVVM framework for building web applications in ASP.NET. I worked mainly on its binding compiler, runtime code generation, JavaScript transpiler, validation and developer tooling."
 logo = "/img/dotvvm.png"
 tags = ["MVVM", "ASP.NET", ".NET", "Web"]
 
@@ -16,5 +18,6 @@ tags = ["MVVM", "ASP.NET", ".NET", "Web"]
 name = "Robo-RoboRally"
 url = "https://gitlab.com/roboroborally"
 role = "Student @ MFF.CUNI.CZ"
+description = "Group project to robotize the RoboRally board game. I modified a 2D plotter to move board elements, running existing 3D-printer firmware on an 8-bit AVR microcontroller, and wrote the .NET Core driver that the other modules use to control it."
 icon = "fa-solid fa-microchip"
-tags = ["AVR MCU", "Electronics", "C", ".NET"]
+tags = ["AVR MCU", "Robotics", "Firmware", "C", ".NET"]

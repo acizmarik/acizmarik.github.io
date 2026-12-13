@@ -18,6 +18,7 @@
         <p class="subtitle is-6">{{ .role }}</p>
       </div>
     </div>
+    {{ with .description }}<p>{{ . }}</p>{{ end }}
     {{ range .tags }}<span class="tag is-primary">{{ . }}</span> {{ end }}
   </div>
 </div>
