@@ -1,7 +1,7 @@
 baseURL = "https://acizmarik.com/"
 languageCode = "en-us"
 title = "Andrej Čižmárik"
-disableKinds = ["taxonomy", "taxonomyTerm"]
+disableKinds = ["taxonomy"]
 enableRobotsTXT = true
 
 [params]

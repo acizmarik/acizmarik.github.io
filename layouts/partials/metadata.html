@@ -3,9 +3,7 @@
 <span class="icon"><i class="fa fa-calendar"></i></span>
 <time datetime="{{ $dateTime }}">{{ .PublishDate.Format $dateFormat }}</time>
 {{ with .Params.tags }}
-<i data-feather="tag"></i>
-{{ range . }}
-{{ $href := print (absURL "tags/") (urlize .) }}
-<button class="button" href="{{ $href }}">{{ . }}</button>
-{{ end }}
+<span class="tags is-inline-flex">
+{{ range . }}<span class="tag">{{ . }}</span>{{ end }}
+</span>
 {{ end }}
