@@ -4,6 +4,14 @@ title = "Andrej Čižmárik"
 disableKinds = ["taxonomy"]
 enableRobotsTXT = true
 
+[[module.mounts]]
+  source = "static"
+  target = "static"
+[[module.mounts]]
+  source = "node_modules/@fortawesome/fontawesome-free/webfonts"
+  target = "static/webfonts"
+  includeFiles = ["fa-solid-900.*", "fa-regular-400.*", "fa-brands-400.*"]
+
 [params]
   mainSections = ["posts"]
   description = "Andrej Čižmárik writes about .NET, program analysis and concurrency."
@@ -15,20 +23,20 @@ enableRobotsTXT = true
     [params.bio.tags]
       [params.bio.tags.location]
         weight = 1
-        css = "fa fa-map-marker"
+        css = "fa-solid fa-location-dot"
         text = "Prague, Czech Republic, EU"
       [params.bio.tags.company]
         weight = 2
-        css = "fa fa-building-o"
+        css = "fa-regular fa-building"
         text = "Veeam Software s.r.o."
       [params.bio.tags.mail]
         weight = 3
-        css = "fa fa-envelope"
+        css = "fa-solid fa-envelope"
         text = "info@acizmarik.com"
         link = "mailto:info@acizmarik.com"
       [params.bio.tags.linkedin]
         weight = 4
-        css = "fa fa-linkedin"
+        css = "fa-brands fa-linkedin"
         text = "Curriculum Vitae"
         link = "https://linkedin.com/in/acizmarik"
     [params.bio.texts]

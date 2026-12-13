@@ -1,6 +1,6 @@
 {{ $dateTime := .PublishDate.Format "2006-01-02" }}
 {{ $dateFormat := .Site.Params.dateFormat | default "Jan 2, 2006" }}
-<span class="icon"><i class="fa fa-calendar"></i></span>
+<span class="icon"><i class="fa-solid fa-calendar-days"></i></span>
 <time datetime="{{ $dateTime }}">{{ .PublishDate.Format $dateFormat }}</time>
 {{ with .Params.tags }}
 <span class="tags is-inline-flex">

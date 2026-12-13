@@ -16,5 +16,5 @@ tags = ["MVVM", "ASP.NET", ".NET", "Web"]
 name = "Robo-RoboRally"
 url = "https://gitlab.com/roboroborally"
 role = "Student @ MFF.CUNI.CZ"
-icon = "fa fa-microchip"
+icon = "fa-solid fa-microchip"
 tags = ["AVR MCU", "Electronics", "C", ".NET"]

@@ -9,6 +9,12 @@
 );
 @use "bulma/versions/bulma-no-dark-mode";
 
+// Font Awesome Free, self-hosted; fonts are mounted to /webfonts in config.toml
+@use "@fortawesome/fontawesome-free/scss/fontawesome";
+@use "@fortawesome/fontawesome-free/scss/solid";
+@use "@fortawesome/fontawesome-free/scss/regular";
+@use "@fortawesome/fontawesome-free/scss/brands";
+
 // Bulma 1 colors the burger with the link color, which is invisible on a primary navbar
 .navbar.is-primary .navbar-burger {
   color: var(--bulma-primary-invert);
